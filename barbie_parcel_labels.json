@@ -1,0 +1,345 @@
+{
+  "space": "TT_N27 Talairach",
+  "labels": {
+    "1": {
+      "hemisphere": "Left",
+      "parcel": "Transverse temporal (Heschl’s gyrus)",
+      "group": "Temporal"
+    },
+    "2": {
+      "hemisphere": "Right",
+      "parcel": "Transverse temporal (Heschl’s gyrus)",
+      "group": "Temporal"
+    },
+    "3": {
+      "hemisphere": "Left",
+      "parcel": "Superior temporal",
+      "group": "Temporal"
+    },
+    "4": {
+      "hemisphere": "Right",
+      "parcel": "Superior temporal",
+      "group": "Temporal"
+    },
+    "5": {
+      "hemisphere": "Left",
+      "parcel": "Banks of superior temporal sulcus",
+      "group": "Temporal"
+    },
+    "6": {
+      "hemisphere": "Right",
+      "parcel": "Banks of superior temporal sulcus",
+      "group": "Temporal"
+    },
+    "7": {
+      "hemisphere": "Left",
+      "parcel": "Middle temporal",
+      "group": "Temporal"
+    },
+    "8": {
+      "hemisphere": "Right",
+      "parcel": "Middle temporal",
+      "group": "Temporal"
+    },
+    "9": {
+      "hemisphere": "Left",
+      "parcel": "Inferior temporal",
+      "group": "Temporal"
+    },
+    "10": {
+      "hemisphere": "Right",
+      "parcel": "Inferior temporal",
+      "group": "Temporal"
+    },
+    "11": {
+      "hemisphere": "Left",
+      "parcel": "Temporalpole",
+      "group": "Temporal"
+    },
+    "12": {
+      "hemisphere": "Right",
+      "parcel": "Temporalpole",
+      "group": "Temporal"
+    },
+    "13": {
+      "hemisphere": "Left",
+      "parcel": "Fusiform",
+      "group": "Temporal"
+    },
+    "14": {
+      "hemisphere": "Right",
+      "parcel": "Fusiform",
+      "group": "Temporal"
+    },
+    "15": {
+      "hemisphere": "Left",
+      "parcel": "Parahippocampal",
+      "group": "Temporal"
+    },
+    "16": {
+      "hemisphere": "Right",
+      "parcel": "Parahippocampal",
+      "group": "Temporal"
+    },
+    "17": {
+      "hemisphere": "Left",
+      "parcel": "Entorhinal",
+      "group": "Temporal"
+    },
+    "18": {
+      "hemisphere": "Right",
+      "parcel": "Entorhinal",
+      "group": "Temporal"
+    },
+    "19": {
+      "hemisphere": "Left",
+      "parcel": "Pars opercularis",
+      "group": "Frontal"
+    },
+    "20": {
+      "hemisphere": "Right",
+      "parcel": "Pars opercularis",
+      "group": "Frontal"
+    },
+    "21": {
+      "hemisphere": "Left",
+      "parcel": "Pars triangularis",
+      "group": "Frontal"
+    },
+    "22": {
+      "hemisphere": "Right",
+      "parcel": "Pars triangularis",
+      "group": "Frontal"
+    },
+    "23": {
+      "hemisphere": "Left",
+      "parcel": "Pars orbitalis",
+      "group": "Frontal"
+    },
+    "24": {
+      "hemisphere": "Right",
+      "parcel": "Pars orbitalis",
+      "group": "Frontal"
+    },
+    "25": {
+      "hemisphere": "Left",
+      "parcel": "Caudal middle frontal",
+      "group": "Frontal"
+    },
+    "26": {
+      "hemisphere": "Right",
+      "parcel": "Caudal middle frontal",
+      "group": "Frontal"
+    },
+    "27": {
+      "hemisphere": "Left",
+      "parcel": "Rostral middle frontal",
+      "group": "Frontal"
+    },
+    "28": {
+      "hemisphere": "Right",
+      "parcel": "Rostral middle frontal",
+      "group": "Frontal"
+    },
+    "29": {
+      "hemisphere": "Left",
+      "parcel": "Superiorfrontal",
+      "group": "Frontal"
+    },
+    "30": {
+      "hemisphere": "Right",
+      "parcel": "Superiorfrontal",
+      "group": "Frontal"
+    },
+    "31": {
+      "hemisphere": "Left",
+      "parcel": "Precentral",
+      "group": "Frontal"
+    },
+    "32": {
+      "hemisphere": "Right",
+      "parcel": "Precentral",
+      "group": "Frontal"
+    },
+    "33": {
+      "hemisphere": "Left",
+      "parcel": "Paracentral",
+      "group": "Frontal"
+    },
+    "34": {
+      "hemisphere": "Right",
+      "parcel": "Paracentral",
+      "group": "Frontal"
+    },
+    "35": {
+      "hemisphere": "Left",
+      "parcel": "Lateral orbitofrontal",
+      "group": "Frontal"
+    },
+    "36": {
+      "hemisphere": "Right",
+      "parcel": "Lateral orbitofrontal",
+      "group": "Frontal"
+    },
+    "37": {
+      "hemisphere": "Left",
+      "parcel": "Medial orbitofrontal",
+      "group": "Frontal"
+    },
+    "38": {
+      "hemisphere": "Right",
+      "parcel": "Medial orbitofrontal",
+      "group": "Frontal"
+    },
+    "39": {
+      "hemisphere": "Left",
+      "parcel": "Frontalpole",
+      "group": "Frontal"
+    },
+    "40": {
+      "hemisphere": "Right",
+      "parcel": "Frontalpole",
+      "group": "Frontal"
+    },
+    "41": {
+      "hemisphere": "Left",
+      "parcel": "Supramarginal",
+      "group": "Parietal"
+    },
+    "42": {
+      "hemisphere": "Right",
+      "parcel": "Supramarginal",
+      "group": "Parietal"
+    },
+    "43": {
+      "hemisphere": "Left",
+      "parcel": "Inferiorparietal",
+      "group": "Parietal"
+    },
+    "44": {
+      "hemisphere": "Right",
+      "parcel": "Inferiorparietal",
+      "group": "Parietal"
+    },
+    "45": {
+      "hemisphere": "Left",
+      "parcel": "Superiorparietal",
+      "group": "Parietal"
+    },
+    "46": {
+      "hemisphere": "Right",
+      "parcel": "Superiorparietal",
+      "group": "Parietal"
+    },
+    "47": {
+      "hemisphere": "Left",
+      "parcel": "Postcentral",
+      "group": "Parietal"
+    },
+    "48": {
+      "hemisphere": "Right",
+      "parcel": "Postcentral",
+      "group": "Parietal"
+    },
+    "49": {
+      "hemisphere": "Left",
+      "parcel": "Precuneus",
+      "group": "Parietal"
+    },
+    "50": {
+      "hemisphere": "Right",
+      "parcel": "Precuneus",
+      "group": "Parietal"
+    },
+    "51": {
+      "hemisphere": "Left",
+      "parcel": "Lateraloccipital",
+      "group": "Occipital"
+    },
+    "52": {
+      "hemisphere": "Right",
+      "parcel": "Lateraloccipital",
+      "group": "Occipital"
+    },
+    "53": {
+      "hemisphere": "Left",
+      "parcel": "Lingual",
+      "group": "Occipital"
+    },
+    "54": {
+      "hemisphere": "Right",
+      "parcel": "Lingual",
+      "group": "Occipital"
+    },
+    "55": {
+      "hemisphere": "Left",
+      "parcel": "Cuneus",
+      "group": "Occipital"
+    },
+    "56": {
+      "hemisphere": "Right",
+      "parcel": "Cuneus",
+      "group": "Occipital"
+    },
+    "57": {
+      "hemisphere": "Left",
+      "parcel": "Pericalcarine",
+      "group": "Occipital"
+    },
+    "58": {
+      "hemisphere": "Right",
+      "parcel": "Pericalcarine",
+      "group": "Occipital"
+    },
+    "59": {
+      "hemisphere": "Left",
+      "parcel": "Insula",
+      "group": "Limbic / Insula"
+    },
+    "60": {
+      "hemisphere": "Right",
+      "parcel": "Insula",
+      "group": "Limbic / Insula"
+    },
+    "61": {
+      "hemisphere": "Left",
+      "parcel": "Rostral anterior cingulate",
+      "group": "Limbic / Insula"
+    },
+    "62": {
+      "hemisphere": "Right",
+      "parcel": "Rostral anterior cingulate",
+      "group": "Limbic / Insula"
+    },
+    "63": {
+      "hemisphere": "Left",
+      "parcel": "Caudal anterior cingulate",
+      "group": "Limbic / Insula"
+    },
+    "64": {
+      "hemisphere": "Right",
+      "parcel": "Caudal anterior cingulate",
+      "group": "Limbic / Insula"
+    },
+    "65": {
+      "hemisphere": "Left",
+      "parcel": "Posteriorcingulate",
+      "group": "Limbic / Insula"
+    },
+    "66": {
+      "hemisphere": "Right",
+      "parcel": "Posteriorcingulate",
+      "group": "Limbic / Insula"
+    },
+    "67": {
+      "hemisphere": "Left",
+      "parcel": "Isthmus of cingulate",
+      "group": "Limbic / Insula"
+    },
+    "68": {
+      "hemisphere": "Right",
+      "parcel": "Isthmus of cingulate",
+      "group": "Limbic / Insula"
+    }
+  }
+}
